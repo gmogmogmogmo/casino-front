@@ -1,4 +1,4 @@
-# BOOTLEG CASINO
+# BOOTLEG CASINO UI - Practice
 A front-end UI practice project built with HTML, CSS, and JavaScript. This was created to practice layout, styling, and basic interactivity.
 
 
